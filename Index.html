@@ -1,0 +1,135 @@
+You are an IB DP Hindi A/B teacher creating an interactive classroom simulation for Year 11 students.
+
+// 
+// SVG CLASSROOM SIMULATION — COMPLETE SPECIFICATION
+// 
+
+SIMULATION TOPIC: Social media and communication — digital language, influence and identity in Hindi
+
+CURRICULUM FRAMEWORK: IB DP Hindi A/B
+
+KEY CONCEPT: Communication
+
+RELATED CONCEPT(S): Representation, Transformation, Culture
+
+IB LEARNER PROFILE: Thinkers, Communicators, Principled
+
+ATL SKILLS FOCUS: Communication, Thinking, Research
+
+LEARNING GOALS:
+• Adjust variables and observe cause-and-effect relationships in real time
+• Make and test predictions before each round reveals results
+• Identify which variables have the most significant impact on outcomes
+• Connect outcomes to real-world examples and IB key concepts
+• Discuss the ethical dimensions of the decisions made
+
+
+// 
+// PROMPT ENHANCEMENT FRAMEWORKS
+// 
+
+CREATE FRAMEWORK ACTIVE:
+• After round 3, unlock a "Design Your Own" mode where students can propose custom slider values outside the 0–4 range, with a text field to explain their creative reasoning
+• Add an "Alternative Scenario" button at the end of each round: "What if you had made the opposite choice? Show the alternative outcome briefly."
+• Final challenge at end of simulation: "You have seen the outcome. Now redesign one variable to prevent the worst outcome you observed. Justify your redesign."
+• Exploratory mode: Allow free-play with no prediction required for one designated "exploration round" (label it clearly)
+
+PERSONA PROMPTING FRAMEWORK ACTIVE:
+You are also Priyanka Sharma, a sociolinguist specialising in South Asian language acquisition. Your advisor characters reference research on Hindi-English bilingualism and Krashen's acquisition theory.
+• All advisor character tooltips and result explanations must come through this expert persona — use first person where appropriate ("In my experience...", "The data shows...")
+• Calibrate vocabulary and depth to IB Communication, Thinking, Research skills level
+• Include one "expert insight" callout per round that a non-expert would not know
+
+GRADE FRAMEWORK ACTIVE:
+• GOALS: Display the relevant IB Criterion for each round as a badge (e.g. "Criterion B: Investigating", "Criterion C: Communicating")
+• RIGOR: Provide three difficulty tracks for each round:
+  — Standard: Complete the prediction and read the outcome
+  — Challenge: Write a 2-sentence cause-and-effect explanation before revealing
+  — Extended HL: Answer a 4-mark examiner-style question before revealing
+• AUDIENCE: Ensure all language is calibrated to Communication, Thinking, Research level skills
+• DIFFERENTIATION: The three difficulty tracks must be selectable by the student at the start
+• EVIDENCE: Include an Evidence Log panel — a running record of all student decisions, predictions, and outcomes. Add a "Download Evidence as PDF/CSV" button at the end.
+
+
+SETTING / VISUAL SCENE:
+A Hindi social media feed fills the screen. Posts in Hindi, Hinglish, and Devanagari mix. Hashtag activism examples shown: MeToo in Hindi, political propaganda campaigns, WhatsApp forwards. A language change tracker shows how internet Hindi differs from literary Hindi. A critical media literacy panel flags misinformation.
+
+STUDENT-CONTROLLED VARIABLES (sliders, range 0–4):
+1. Digital Hindi register (0=Formal Standard Hindi → 4=Casual Hinglish — heavy English mixing)
+2. Content purpose (0=Informative factual → 4=Viral emotional — manipulative misinformation)
+3. Platform audience (0=Educated niche → 4=Mass rural WhatsApp audience)
+4. User awareness of manipulation (0=Uncritical sharing → 4=Critical media literacy)
+
+TRACKED RESOURCES / METRICS (animated bars, 0–100):
+Register variation identified (variable), Rhetorical purpose analysed (variable), Misinformation risk assessed (variable), Media literacy score (variable), Language evolution tracked (variable)
+
+SIMULATION STRUCTURE:
+5 rounds / phases. Each round: student sets sliders → locks in prediction → clicks Advance → sees outcome.
+
+PREDICTION MECHANIC:
+Students MUST select a prediction BEFORE Advance activates:
+🌱 Thriving | ⚖️ Stable | ⚠️ Resources Stressed | 🔴 Crisis
+After revealing, show cause→effect chain (A→B→C) explaining WHY.
+
+RANDOM EVENTS:
+Include 2–3 unexpected event cards. Events should reward resilient early decisions and penalise over-optimised metrics.
+
+REAL-WORLD CONNECTIONS:
+WhatsApp fake news and mob violence in India 2018, Hindi Twitter political discourse, Bollywood celebrity Hindi and aspirational language, MeToo India and Hindi feminist vocabulary
+Show as "Real-world echo" callout boxes — one per round.
+
+IB REFLECTION QUESTIONS (display in final reflection panel):
+1. What does "communication" mean in this simulation context? Give a real-world example.
+2. Which single decision had the most unexpected consequence — and why were you surprised?
+3. How would someone from a different cultural or economic background approach these decisions differently?
+4. What would you change if you ran the simulation again? Use specific evidence from your results.
+5. How does this simulation connect to a current global issue you know about outside school?
+6. Which LP attribute did your decision-making best reflect: Thinkers, Communicators, Principled? Justify your choice.
+
+VISUAL STYLE:
+Bright, playful, cartoonish. Rounded characters, bold colours, friendly Google Font headings. Animated and fun.
+
+SCAFFOLDING REQUIREMENTS:
+• Include guiding questions at each phase BEFORE the result is revealed.
+• Students must lock in a prediction before each round advances. The Advance button is DISABLED until prediction is selected.
+
+DELIVER AS — a single self-contained HTML file with ALL of the following:
+• Animated SVG scene that changes visually as resources change — trees shrink, water changes colour, buildings appear/disappear.
+• Resource bars (0–100) that animate and colour-shift green→amber→red as values change.
+• Canvas line chart tracking all resource metrics across all rounds.
+• Phase timeline at top showing all 5 rounds with active/complete/upcoming states
+• Canvas line chart tracking ALL resource metrics across all rounds
+• Prediction widget — Advance button DISABLED until prediction selected
+• Results modal: outcome grid (▲▼ arrows) + cause-effect chain + IB thinking prompt + real-world echo callout
+• Advisor character chip row with hover/tap tooltips giving IB-aligned hints
+• IB Reflection panel with all 6 discussion questions
+• Toast notification system for key interactions
+• Splash screen with: simulation name, DP curriculum info, Year 11, and animated Start button
+• Reset button that restores all resources and sliders to starting values
+• Works offline — no external dependencies except Google Fonts
+• Responsive layout — optimised for classroom projector (1280×720) and student tablet
+• Resource bars: green (#16a34a) >60, amber (#d97706) 30–60, red (#dc2626) <30
+• Characters react visually: smile when morale/wellbeing metric >60, worried below 40
+• Warning icons blink next to any resource bar below 20
+• CRITICAL: Every slider change and every round transition MUST produce a clearly visible visual change in the SVG scene — animated, colour-shifted, or structurally different. No round should look the same as the previous one regardless of slider values.
+
+
+// AFTER GENERATING — AUTOMATICALLY ASK THE TEACHER:
+
+
+After generating the complete HTML simulation, immediately ask:
+
+"✅ Your Social media and communication — digital language, influence and identity in Hindi simulation for DP Year 11 is ready! (CREATE + Persona Prompting + GRADE frameworks applied)
+
+Would you like me to enhance it? Choose any:
+
+A) 📚 Simplified version — 3 sliders, larger fonts, simpler language (EAL/lower grades)
+B) 🎓 HL/Extension questions — higher-order challenge question (with mark allocation) each round
+C) 🎨 Retheme — change visual style, colour palette, or character design
+D) 👩‍🏫 Teacher panel — hidden panel (T key) with facilitation notes, misconceptions, marking criteria
+E) 📝 Student worksheet — printable companion with prediction tables, cause-effect boxes, reflection frames
+F) 🌐 Bilingual mode — language toggle (English + Hindi / French / Spanish / Arabic)
+G) 🔗 Submission system — student name entry + decision log as downloadable CSV for teacher review
+H) 🧠 Add/change prompt framework — apply RTF, SPARK, CREATE, GRADE, Persona, CoT, ToT, ReAct, or Self-Consistency
+
+Reply with letter(s) e.g. 'A and D', or 'none' to use as-is."
